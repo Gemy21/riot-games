@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIOT GAMES Store</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://www.riotgames.com/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://www.riotgames.com/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://www.riotgames.com/apple-touch-icon.png">
+    <link rel="manifest" href="https://www.riotgames.com/site.webmanifest">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home" style="color: #e81c24; font-weight: bold; font-size: 1.8rem; text-decoration: none; letter-spacing: 2px;">RIOT GAMES</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#merch">Merchandise</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="cart-icon">
+            <a href="cart.html" style="color: inherit;"><i class="fas fa-shopping-cart"></i></a>
+            <span class="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <video autoplay muted loop class="hero-video">
+            <source src="https://cdn.riotgames.com/videos/riot-games-2023-reel.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>Welcome to RIOT GAMES Store</h1>
+            <p>Discover our latest games and exclusive merchandise</p>
+            <a href="#games" class="cta-button">Explore Games</a>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="games-section">
+        <h2>Our Games</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <img src="/images/960x0.webp" alt="VALORANT">
+                <h3>VALORANT</h3>
+                <p>5v5 character-based tactical shooter</p>
+                <button class="buy-button">Buy Now</button>
+            </div>
+            <div class="game-card">
+                <img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Ahri_0.jpg" alt="League of Legends">
+                <h3>League of Legends</h3>
+                <p>Team-based strategy game</p>
+                <button class="buy-button">Buy Now</button>
+            </div>
+            <div class="game-card">
+                <img src="/images/Wild-Rift_1417668238_548875_1440x810.png" alt="Wild Rift">
+                <h3>Wild Rift</h3>
+                <p>Mobile MOBA experience</p>
+                <button class="buy-button">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Merchandise Section -->
+    <section id="merch" class="merch-section">
+        <h2>Exclusive Merchandise</h2>
+        <div class="merch-grid">
+            <div class="merch-card">
+                <img src="/images/B1pppR4gVKL._CLa_2140,2000_51LzxkSIgwL.png_0,0,2140,2000+0.0,0.0,2140.0,2000.0_AC_UY1000_.jpeg" alt="RIOT T-Shirt">
+                <h3>RIOT T-Shirt</h3>
+                <p>$29.99</p>
+                <button class="buy-button">Add to Cart</button>
+            </div>
+            <div class="merch-card">
+                <img src="/images/RIOT_Red_Hoodie_Mock_up.webp" alt="RIOT Hoodie">
+                <h3>RIOT Hoodie</h3>
+                <p>$49.99</p>
+                <button class="buy-button">Add to Cart</button>
+            </div>
+            <div class="merch-card">
+                <img src="/images/il_340x270.5733502515_qjii.webp" alt="Gaming Mousepad">
+                <h3>Gaming Mousepad</h3>
+                <p>$19.99</p>
+                <button class="buy-button">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About RIOT GAMES</h2>
+        <div class="about-content">
+            <img src="/images/Riot-Games.webp" alt="RIOT Office">
+            <p>RIOT GAMES is a leading developer and publisher of competitive multiplayer games. We're dedicated to creating the most engaging and innovative gaming experiences for players worldwide.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: support@riotgames.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 RIOT GAMES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
